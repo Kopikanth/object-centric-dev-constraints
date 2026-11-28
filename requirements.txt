@@ -1,0 +1,5 @@
+# Kaggle already ships torch/torchvision/tensorflow; install only what is missing:
+tensorboard
+moviepy
+tensorflow-datasets
+scipy
