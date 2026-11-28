@@ -34,12 +34,19 @@ Defaults from `train.py` unless listed. Fill the table with what you actually ra
 | test videos | TODO |
 | GPU / total training time | TODO |
 
-## Results
+## Results (Phase 1)
 
-| Dataset | Model | Input | Test videos | FG-ARI (%) |
-|---|---|---|---|---|
-| MOVi-A | STEVE | 64x64 | TODO | **TODO** |
+| Dataset | Model | Input | Train videos | Test videos | FG-ARI (%) |
+|---------|-------|-------|--------------|-------------|------------|
+| MOVi-A  | STEVE | 64x64 | 1000         | 120         | 30.37      |
 
+FG-ARI is the video-level foreground ARI from `steve/eval_fgari_video.py`, computed on
+120 held-out videos from the MOVi-A validation split (480 episodes, background excluded).
+Evaluated with the best-validation-loss checkpoint (epoch 29, val loss 193.69).
+
+Training was reduced compared with the paper (30 epochs / 6,990 steps instead of 200k steps)
+because of compute limits. Single seed (0), one T4 GPU on Google Colab, ~2 hours.
+Validation loss fell from 1151.9 (epoch 1) to 193.7 (epoch 29).
 ## How to reproduce (Kaggle, GPU + Internet on)
 
 ```bash
