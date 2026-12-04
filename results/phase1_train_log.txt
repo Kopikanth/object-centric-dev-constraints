@@ -1,0 +1,240 @@
+Train Epoch:   1 [    0/  233] 	 Loss: 4553.784180 	 MSE: 2413.337646
+Train Epoch:   1 [   46/  233] 	 Loss: 2482.684082 	 MSE: 343.818604
+Train Epoch:   1 [   92/  233] 	 Loss: 2110.489014 	 MSE: 54.029667
+Train Epoch:   1 [  138/  233] 	 Loss: 1751.579590 	 MSE: 29.995653
+Train Epoch:   1 [  184/  233] 	 Loss: 1461.949707 	 MSE: 30.600769
+Train Epoch:   1 [  230/  233] 	 Loss: 1159.250854 	 MSE: 24.947500
+====> Epoch:   1 	 Loss = 1151.878098
+====> Best Loss = 1151.878098 @ Epoch 1
+Train Epoch:   2 [    0/  233] 	 Loss: 1158.882080 	 MSE: 29.204617
+Train Epoch:   2 [   46/  233] 	 Loss: 885.103027 	 MSE: 34.693569
+Train Epoch:   2 [   92/  233] 	 Loss: 838.400940 	 MSE: 29.067207
+Train Epoch:   2 [  138/  233] 	 Loss: 878.548462 	 MSE: 33.392902
+Train Epoch:   2 [  184/  233] 	 Loss: 940.605713 	 MSE: 32.899864
+Train Epoch:   2 [  230/  233] 	 Loss: 879.697144 	 MSE: 28.860901
+====> Epoch:   2 	 Loss = 828.719072
+====> Best Loss = 828.719072 @ Epoch 2
+Train Epoch:   3 [    0/  233] 	 Loss: 771.731018 	 MSE: 22.173483
+Train Epoch:   3 [   46/  233] 	 Loss: 963.116272 	 MSE: 29.290506
+Train Epoch:   3 [   92/  233] 	 Loss: 962.707703 	 MSE: 25.619406
+Train Epoch:   3 [  138/  233] 	 Loss: 913.662354 	 MSE: 25.052336
+Train Epoch:   3 [  184/  233] 	 Loss: 976.392639 	 MSE: 28.092960
+Train Epoch:   3 [  230/  233] 	 Loss: 1076.645508 	 MSE: 22.711412
+====> Epoch:   3 	 Loss = 1113.955918
+====> Best Loss = 828.719072 @ Epoch 2
+Train Epoch:   4 [    0/  233] 	 Loss: 1119.374023 	 MSE: 21.661194
+Train Epoch:   4 [   46/  233] 	 Loss: 1176.484741 	 MSE: 21.728922
+Train Epoch:   4 [   92/  233] 	 Loss: 1051.656128 	 MSE: 18.410767
+Train Epoch:   4 [  138/  233] 	 Loss: 1019.583374 	 MSE: 17.111378
+Train Epoch:   4 [  184/  233] 	 Loss: 921.571045 	 MSE: 22.008690
+Train Epoch:   4 [  230/  233] 	 Loss: 723.261353 	 MSE: 14.884674
+====> Epoch:   4 	 Loss = 697.383605
+====> Best Loss = 697.383605 @ Epoch 4
+Train Epoch:   5 [    0/  233] 	 Loss: 698.693604 	 MSE: 18.960880
+Train Epoch:   5 [   46/  233] 	 Loss: 692.687256 	 MSE: 19.450644
+Train Epoch:   5 [   92/  233] 	 Loss: 627.606140 	 MSE: 17.507450
+Train Epoch:   5 [  138/  233] 	 Loss: 522.042603 	 MSE: 16.967405
+Train Epoch:   5 [  184/  233] 	 Loss: 537.519104 	 MSE: 20.930672
+Train Epoch:   5 [  230/  233] 	 Loss: 557.877380 	 MSE: 18.457493
+====> Epoch:   5 	 Loss = 504.577149
+====> Best Loss = 504.577149 @ Epoch 5
+Train Epoch:   6 [    0/  233] 	 Loss: 520.833252 	 MSE: 17.402609
+Train Epoch:   6 [   46/  233] 	 Loss: 480.884125 	 MSE: 16.328024
+Train Epoch:   6 [   92/  233] 	 Loss: 415.800873 	 MSE: 13.325710
+Train Epoch:   6 [  138/  233] 	 Loss: 397.522705 	 MSE: 15.543302
+Train Epoch:   6 [  184/  233] 	 Loss: 334.825531 	 MSE: 15.972344
+Train Epoch:   6 [  230/  233] 	 Loss: 336.887329 	 MSE: 15.092275
+====> Epoch:   6 	 Loss = 329.135690
+====> Best Loss = 329.135690 @ Epoch 6
+Train Epoch:   7 [    0/  233] 	 Loss: 325.112488 	 MSE: 13.618894
+Train Epoch:   7 [   46/  233] 	 Loss: 336.850433 	 MSE: 14.886631
+Train Epoch:   7 [   92/  233] 	 Loss: 306.128937 	 MSE: 13.793370
+Train Epoch:   7 [  138/  233] 	 Loss: 313.021179 	 MSE: 13.381699
+Train Epoch:   7 [  184/  233] 	 Loss: 305.635254 	 MSE: 11.486247
+Train Epoch:   7 [  230/  233] 	 Loss: 299.056824 	 MSE: 11.774818
+====> Epoch:   7 	 Loss = 308.262734
+====> Best Loss = 308.262734 @ Epoch 7
+Train Epoch:   8 [    0/  233] 	 Loss: 311.346130 	 MSE: 12.967934
+Train Epoch:   8 [   46/  233] 	 Loss: 267.612518 	 MSE: 12.167321
+Train Epoch:   8 [   92/  233] 	 Loss: 285.556335 	 MSE: 15.527788
+Train Epoch:   8 [  138/  233] 	 Loss: 274.709045 	 MSE: 14.173189
+Train Epoch:   8 [  184/  233] 	 Loss: 275.683838 	 MSE: 13.295013
+Train Epoch:   8 [  230/  233] 	 Loss: 287.120483 	 MSE: 16.564838
+====> Epoch:   8 	 Loss = 262.544850
+====> Best Loss = 262.544850 @ Epoch 8
+Train Epoch:   9 [    0/  233] 	 Loss: 253.582611 	 MSE: 12.390470
+Train Epoch:   9 [   46/  233] 	 Loss: 276.511688 	 MSE: 13.938899
+Train Epoch:   9 [   92/  233] 	 Loss: 259.895203 	 MSE: 13.061737
+Train Epoch:   9 [  138/  233] 	 Loss: 262.663483 	 MSE: 13.796903
+Train Epoch:   9 [  184/  233] 	 Loss: 251.650528 	 MSE: 12.256169
+Train Epoch:   9 [  230/  233] 	 Loss: 258.836945 	 MSE: 13.480040
+====> Epoch:   9 	 Loss = 247.997419
+====> Best Loss = 247.997419 @ Epoch 9
+Train Epoch:  10 [    0/  233] 	 Loss: 238.701416 	 MSE: 11.244250
+Train Epoch:  10 [   46/  233] 	 Loss: 250.904770 	 MSE: 13.422762
+Train Epoch:  10 [   92/  233] 	 Loss: 255.544128 	 MSE: 13.236863
+Train Epoch:  10 [  138/  233] 	 Loss: 296.578278 	 MSE: 13.298429
+Train Epoch:  10 [  184/  233] 	 Loss: 256.159729 	 MSE: 17.376289
+Train Epoch:  10 [  230/  233] 	 Loss: 271.252533 	 MSE: 13.397682
+====> Epoch:  10 	 Loss = 259.296272
+====> Best Loss = 247.997419 @ Epoch 9
+Train Epoch:  11 [    0/  233] 	 Loss: 266.092316 	 MSE: 16.230831
+Train Epoch:  11 [   46/  233] 	 Loss: 261.156189 	 MSE: 14.223114
+Train Epoch:  11 [   92/  233] 	 Loss: 287.974518 	 MSE: 11.884390
+Train Epoch:  11 [  138/  233] 	 Loss: 251.684540 	 MSE: 11.551997
+Train Epoch:  11 [  184/  233] 	 Loss: 242.544403 	 MSE: 11.208060
+Train Epoch:  11 [  230/  233] 	 Loss: 253.997406 	 MSE: 12.296262
+====> Epoch:  11 	 Loss = 239.062957
+====> Best Loss = 239.062957 @ Epoch 11
+Train Epoch:  12 [    0/  233] 	 Loss: 246.749664 	 MSE: 11.640581
+Train Epoch:  12 [   46/  233] 	 Loss: 233.088837 	 MSE: 11.140596
+Train Epoch:  12 [   92/  233] 	 Loss: 261.566833 	 MSE: 12.692273
+Train Epoch:  12 [  138/  233] 	 Loss: 250.319550 	 MSE: 13.294156
+Train Epoch:  12 [  184/  233] 	 Loss: 228.974838 	 MSE: 10.799024
+Train Epoch:  12 [  230/  233] 	 Loss: 258.275543 	 MSE: 13.954602
+====> Epoch:  12 	 Loss = 240.058095
+====> Best Loss = 239.062957 @ Epoch 11
+Train Epoch:  13 [    0/  233] 	 Loss: 253.355713 	 MSE: 11.944685
+Train Epoch:  13 [   46/  233] 	 Loss: 266.684021 	 MSE: 12.785605
+Train Epoch:  13 [   92/  233] 	 Loss: 240.148346 	 MSE: 10.823473
+Train Epoch:  13 [  138/  233] 	 Loss: 232.731583 	 MSE: 10.123281
+Train Epoch:  13 [  184/  233] 	 Loss: 262.593384 	 MSE: 10.259213
+Train Epoch:  13 [  230/  233] 	 Loss: 251.765869 	 MSE: 10.870893
+====> Epoch:  13 	 Loss = 275.948204
+====> Best Loss = 239.062957 @ Epoch 11
+Train Epoch:  14 [    0/  233] 	 Loss: 282.944366 	 MSE: 12.198773
+Train Epoch:  14 [   46/  233] 	 Loss: 245.598801 	 MSE: 9.869142
+Train Epoch:  14 [   92/  233] 	 Loss: 241.795883 	 MSE: 10.842546
+Train Epoch:  14 [  138/  233] 	 Loss: 240.622375 	 MSE: 10.160011
+Train Epoch:  14 [  184/  233] 	 Loss: 251.946320 	 MSE: 8.752823
+Train Epoch:  14 [  230/  233] 	 Loss: 250.193832 	 MSE: 9.626122
+====> Epoch:  14 	 Loss = 254.908503
+====> Best Loss = 239.062957 @ Epoch 11
+Train Epoch:  15 [    0/  233] 	 Loss: 241.571518 	 MSE: 9.555438
+Train Epoch:  15 [   46/  233] 	 Loss: 261.679413 	 MSE: 12.038296
+Train Epoch:  15 [   92/  233] 	 Loss: 265.728638 	 MSE: 12.087087
+Train Epoch:  15 [  138/  233] 	 Loss: 252.780304 	 MSE: 10.945829
+Train Epoch:  15 [  184/  233] 	 Loss: 262.647125 	 MSE: 13.656328
+Train Epoch:  15 [  230/  233] 	 Loss: 259.752777 	 MSE: 10.152290
+====> Epoch:  15 	 Loss = 257.871624
+====> Best Loss = 239.062957 @ Epoch 11
+Train Epoch:  16 [    0/  233] 	 Loss: 248.029694 	 MSE: 9.686781
+Train Epoch:  16 [   46/  233] 	 Loss: 260.245300 	 MSE: 9.890133
+Train Epoch:  16 [   92/  233] 	 Loss: 259.301361 	 MSE: 12.271544
+Train Epoch:  16 [  138/  233] 	 Loss: 240.044861 	 MSE: 9.707638
+Train Epoch:  16 [  184/  233] 	 Loss: 246.267700 	 MSE: 9.761394
+Train Epoch:  16 [  230/  233] 	 Loss: 253.062469 	 MSE: 12.482118
+====> Epoch:  16 	 Loss = 241.018009
+====> Best Loss = 239.062957 @ Epoch 11
+Train Epoch:  17 [    0/  233] 	 Loss: 256.708191 	 MSE: 11.649626
+Train Epoch:  17 [   46/  233] 	 Loss: 224.969772 	 MSE: 7.766003
+Train Epoch:  17 [   92/  233] 	 Loss: 246.942841 	 MSE: 11.319205
+Train Epoch:  17 [  138/  233] 	 Loss: 261.493591 	 MSE: 13.767766
+Train Epoch:  17 [  184/  233] 	 Loss: 227.229355 	 MSE: 8.920203
+Train Epoch:  17 [  230/  233] 	 Loss: 228.243179 	 MSE: 8.538723
+====> Epoch:  17 	 Loss = 242.652166
+====> Best Loss = 239.062957 @ Epoch 11
+Train Epoch:  18 [    0/  233] 	 Loss: 251.221069 	 MSE: 11.673106
+Train Epoch:  18 [   46/  233] 	 Loss: 229.122986 	 MSE: 10.293797
+Train Epoch:  18 [   92/  233] 	 Loss: 227.990829 	 MSE: 8.325467
+Train Epoch:  18 [  138/  233] 	 Loss: 247.414185 	 MSE: 11.400994
+Train Epoch:  18 [  184/  233] 	 Loss: 227.233047 	 MSE: 9.878418
+Train Epoch:  18 [  230/  233] 	 Loss: 219.093109 	 MSE: 8.530789
+====> Epoch:  18 	 Loss = 224.293647
+====> Best Loss = 224.293647 @ Epoch 18
+Train Epoch:  19 [    0/  233] 	 Loss: 236.387344 	 MSE: 11.693724
+Train Epoch:  19 [   46/  233] 	 Loss: 243.666061 	 MSE: 10.453876
+Train Epoch:  19 [   92/  233] 	 Loss: 240.720459 	 MSE: 10.418010
+Train Epoch:  19 [  138/  233] 	 Loss: 234.490143 	 MSE: 11.534529
+Train Epoch:  19 [  184/  233] 	 Loss: 228.212234 	 MSE: 11.296958
+Train Epoch:  19 [  230/  233] 	 Loss: 213.720795 	 MSE: 8.109597
+====> Epoch:  19 	 Loss = 222.841242
+====> Best Loss = 222.841242 @ Epoch 19
+Train Epoch:  20 [    0/  233] 	 Loss: 231.819656 	 MSE: 10.500527
+Train Epoch:  20 [   46/  233] 	 Loss: 232.050003 	 MSE: 10.873775
+Train Epoch:  20 [   92/  233] 	 Loss: 234.005585 	 MSE: 11.093971
+Train Epoch:  20 [  138/  233] 	 Loss: 241.109161 	 MSE: 11.398652
+Train Epoch:  20 [  184/  233] 	 Loss: 224.192596 	 MSE: 10.277630
+Train Epoch:  20 [  230/  233] 	 Loss: 209.454498 	 MSE: 8.099704
+====> Epoch:  20 	 Loss = 215.878441
+====> Best Loss = 215.878441 @ Epoch 20
+Train Epoch:  21 [    0/  233] 	 Loss: 227.197800 	 MSE: 11.413915
+Train Epoch:  21 [   46/  233] 	 Loss: 194.921982 	 MSE: 8.108928
+Train Epoch:  21 [   92/  233] 	 Loss: 216.937836 	 MSE: 10.123758
+Train Epoch:  21 [  138/  233] 	 Loss: 200.216599 	 MSE: 8.695057
+Train Epoch:  21 [  184/  233] 	 Loss: 212.285080 	 MSE: 10.146557
+Train Epoch:  21 [  230/  233] 	 Loss: 221.371719 	 MSE: 10.402528
+====> Epoch:  21 	 Loss = 237.574467
+====> Best Loss = 215.878441 @ Epoch 20
+Train Epoch:  22 [    0/  233] 	 Loss: 243.164795 	 MSE: 13.329175
+Train Epoch:  22 [   46/  233] 	 Loss: 205.092468 	 MSE: 9.559073
+Train Epoch:  22 [   92/  233] 	 Loss: 225.855042 	 MSE: 10.051777
+Train Epoch:  22 [  138/  233] 	 Loss: 216.380066 	 MSE: 10.275612
+Train Epoch:  22 [  184/  233] 	 Loss: 215.858490 	 MSE: 10.098211
+Train Epoch:  22 [  230/  233] 	 Loss: 209.606720 	 MSE: 9.488005
+====> Epoch:  22 	 Loss = 214.347509
+====> Best Loss = 214.347509 @ Epoch 22
+Train Epoch:  23 [    0/  233] 	 Loss: 215.031570 	 MSE: 11.146266
+Train Epoch:  23 [   46/  233] 	 Loss: 221.746002 	 MSE: 10.096220
+Train Epoch:  23 [   92/  233] 	 Loss: 227.103119 	 MSE: 11.060119
+Train Epoch:  23 [  138/  233] 	 Loss: 223.559555 	 MSE: 11.401240
+Train Epoch:  23 [  184/  233] 	 Loss: 210.342224 	 MSE: 11.420903
+Train Epoch:  23 [  230/  233] 	 Loss: 203.992783 	 MSE: 7.842404
+====> Epoch:  23 	 Loss = 207.387060
+====> Best Loss = 207.387060 @ Epoch 23
+Train Epoch:  24 [    0/  233] 	 Loss: 215.615433 	 MSE: 9.709248
+Train Epoch:  24 [   46/  233] 	 Loss: 232.183685 	 MSE: 10.990952
+Train Epoch:  24 [   92/  233] 	 Loss: 231.895782 	 MSE: 9.564775
+Train Epoch:  24 [  138/  233] 	 Loss: 226.348541 	 MSE: 11.339012
+Train Epoch:  24 [  184/  233] 	 Loss: 220.912308 	 MSE: 10.726296
+Train Epoch:  24 [  230/  233] 	 Loss: 225.366669 	 MSE: 10.729394
+====> Epoch:  24 	 Loss = 204.746182
+====> Best Loss = 204.746182 @ Epoch 24
+Train Epoch:  25 [    0/  233] 	 Loss: 205.999283 	 MSE: 9.175929
+Train Epoch:  25 [   46/  233] 	 Loss: 206.133804 	 MSE: 8.952585
+Train Epoch:  25 [   92/  233] 	 Loss: 204.870255 	 MSE: 9.859076
+Train Epoch:  25 [  138/  233] 	 Loss: 214.369293 	 MSE: 8.646681
+Train Epoch:  25 [  184/  233] 	 Loss: 218.549133 	 MSE: 10.075309
+Train Epoch:  25 [  230/  233] 	 Loss: 206.850357 	 MSE: 9.240901
+====> Epoch:  25 	 Loss = 204.166957
+====> Best Loss = 204.166957 @ Epoch 25
+Train Epoch:  26 [    0/  233] 	 Loss: 202.014221 	 MSE: 8.330154
+Train Epoch:  26 [   46/  233] 	 Loss: 208.830048 	 MSE: 8.904519
+Train Epoch:  26 [   92/  233] 	 Loss: 196.352325 	 MSE: 8.578181
+Train Epoch:  26 [  138/  233] 	 Loss: 212.707672 	 MSE: 10.225438
+Train Epoch:  26 [  184/  233] 	 Loss: 188.516235 	 MSE: 7.765186
+Train Epoch:  26 [  230/  233] 	 Loss: 213.544403 	 MSE: 9.970359
+====> Epoch:  26 	 Loss = 215.095583
+====> Best Loss = 204.166957 @ Epoch 25
+Train Epoch:  27 [    0/  233] 	 Loss: 214.362274 	 MSE: 9.618763
+Train Epoch:  27 [   46/  233] 	 Loss: 207.289856 	 MSE: 10.352037
+Train Epoch:  27 [   92/  233] 	 Loss: 203.733276 	 MSE: 10.642244
+Train Epoch:  27 [  138/  233] 	 Loss: 215.758972 	 MSE: 9.577229
+Train Epoch:  27 [  184/  233] 	 Loss: 191.128906 	 MSE: 8.472656
+Train Epoch:  27 [  230/  233] 	 Loss: 200.019318 	 MSE: 9.294998
+====> Epoch:  27 	 Loss = 197.802429
+====> Best Loss = 197.802429 @ Epoch 27
+Train Epoch:  28 [    0/  233] 	 Loss: 208.791031 	 MSE: 12.048553
+Train Epoch:  28 [   46/  233] 	 Loss: 226.850510 	 MSE: 11.631882
+Train Epoch:  28 [   92/  233] 	 Loss: 205.163727 	 MSE: 9.595151
+Train Epoch:  28 [  138/  233] 	 Loss: 206.656784 	 MSE: 10.077589
+Train Epoch:  28 [  184/  233] 	 Loss: 194.415131 	 MSE: 9.691109
+Train Epoch:  28 [  230/  233] 	 Loss: 194.836273 	 MSE: 9.251091
+====> Epoch:  28 	 Loss = 198.740631
+====> Best Loss = 197.802429 @ Epoch 27
+Train Epoch:  29 [    0/  233] 	 Loss: 198.775711 	 MSE: 9.627280
+Train Epoch:  29 [   46/  233] 	 Loss: 193.882843 	 MSE: 8.438168
+Train Epoch:  29 [   92/  233] 	 Loss: 212.899353 	 MSE: 9.570603
+Train Epoch:  29 [  138/  233] 	 Loss: 206.305740 	 MSE: 9.636804
+Train Epoch:  29 [  184/  233] 	 Loss: 192.556396 	 MSE: 9.175698
+Train Epoch:  29 [  230/  233] 	 Loss: 204.315521 	 MSE: 10.553596
+====> Epoch:  29 	 Loss = 193.693693
+====> Best Loss = 193.693693 @ Epoch 29
+Train Epoch:  30 [    0/  233] 	 Loss: 186.404770 	 MSE: 9.324462
+Train Epoch:  30 [   46/  233] 	 Loss: 186.729462 	 MSE: 8.130964
+Train Epoch:  30 [   92/  233] 	 Loss: 201.964645 	 MSE: 9.471128
+Train Epoch:  30 [  138/  233] 	 Loss: 197.444077 	 MSE: 9.215188
+Train Epoch:  30 [  184/  233] 	 Loss: 195.044632 	 MSE: 10.531664
+Train Epoch:  30 [  230/  233] 	 Loss: 204.192017 	 MSE: 8.615358
+====> Epoch:  30 	 Loss = 196.289399
+====> Best Loss = 193.693693 @ Epoch 29
