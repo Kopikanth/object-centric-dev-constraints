@@ -29,6 +29,7 @@ parser.add_argument('--ep_len', type=int, default=3)
 
 parser.add_argument('--checkpoint_path', default='checkpoint.pt.tar')
 parser.add_argument('--data_path', default='data/*')
+parser.add_argument('--val_data_path', default='', help="optional glob of a separate validation set; if given, ALL of --data_path is used for training and ALL of --val_data_path for validation (instead of the default 70/15 percent split of --data_path)")
 parser.add_argument('--log_path', default='logs/')
 
 parser.add_argument('--lr_dvae', type=float, default=3e-4)
@@ -72,8 +73,13 @@ log_dir = os.path.join(args.log_path, datetime.today().isoformat())
 writer = SummaryWriter(log_dir)
 writer.add_text('hparams', arg_str)
 
-train_dataset = GlobVideoDataset(root=args.data_path, phase='train', img_size=args.image_size, ep_len=args.ep_len, img_glob='????????_image.png')
-val_dataset = GlobVideoDataset(root=args.data_path, phase='val', img_size=args.image_size, ep_len=args.ep_len, img_glob='????????_image.png')
+if args.val_data_path:
+    # phase='all' keeps every sequence folder (GlobVideoDataset only splits for 'train'/'val'/'test')
+    train_dataset = GlobVideoDataset(root=args.data_path, phase='all', img_size=args.image_size, ep_len=args.ep_len, img_glob='????????_image.png')
+    val_dataset = GlobVideoDataset(root=args.val_data_path, phase='all', img_size=args.image_size, ep_len=args.ep_len, img_glob='????????_image.png')
+else:
+    train_dataset = GlobVideoDataset(root=args.data_path, phase='train', img_size=args.image_size, ep_len=args.ep_len, img_glob='????????_image.png')
+    val_dataset = GlobVideoDataset(root=args.data_path, phase='val', img_size=args.image_size, ep_len=args.ep_len, img_glob='????????_image.png')
 
 loader_kwargs = {
     'batch_size': args.batch_size,
