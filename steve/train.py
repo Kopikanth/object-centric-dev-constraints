@@ -28,6 +28,7 @@ parser.add_argument('--img_channels', type=int, default=3)
 parser.add_argument('--ep_len', type=int, default=3)
 
 parser.add_argument('--checkpoint_path', default='checkpoint.pt.tar')
+parser.add_argument('--init_model_path', default='', help='initialize model weights only from a .pt state dict or training checkpoint; starts a fresh optimizer and epoch counter')
 parser.add_argument('--data_path', default='data/*')
 parser.add_argument('--val_data_path', default='', help="optional glob of a separate validation set; if given, ALL of --data_path is used for training and ALL of --val_data_path for validation (instead of the default 70/15 percent split of --data_path)")
 parser.add_argument('--log_path', default='logs/')
@@ -99,7 +100,18 @@ log_interval = train_epoch_size // 5
 
 model = STEVE(args)
 
-if os.path.isfile(args.checkpoint_path):
+if args.init_model_path:
+    if not os.path.isfile(args.init_model_path):
+        raise SystemExit(f'--init_model_path does not exist: {args.init_model_path}')
+    initial = torch.load(args.init_model_path, map_location='cpu')
+    if isinstance(initial, dict) and 'model' in initial:
+        initial = initial['model']
+    model.load_state_dict(initial)
+    checkpoint = None
+    start_epoch = 0
+    best_val_loss = math.inf
+    best_epoch = 0
+elif os.path.isfile(args.checkpoint_path):
     checkpoint = torch.load(args.checkpoint_path, map_location='cpu')
     start_epoch = checkpoint['epoch']
     best_val_loss = checkpoint['best_val_loss']
