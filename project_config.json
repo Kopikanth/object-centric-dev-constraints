@@ -1,0 +1,10 @@
+{
+  "student_index": 268252,
+  "student_index_parity": "even",
+  "co3d_category_selection": "official sorted categories 11 through 20 (1-based)",
+  "co3d_seed": 0,
+  "co3d_instances_per_category": 100,
+  "co3d_train_instances_per_category": 80,
+  "input_resolution": 64,
+  "baseline_model": "STEVE"
+}
